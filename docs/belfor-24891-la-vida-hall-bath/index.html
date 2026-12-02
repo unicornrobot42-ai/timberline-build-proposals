@@ -140,7 +140,22 @@
         .work-table .wt-price { text-align: right; font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; font-weight: 500; color: var(--forest); white-space: nowrap; padding-left: 1.2rem; }
         .work-table .wt-flag { display: inline-block; margin-top: 0.4rem; font-size: 0.7rem; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 600; color: #7a5c10; }
 
+        .qty-table { width: 100%; border-collapse: collapse; margin-top: 1.5rem; }
+        .qty-table th { text-align: left; font-size: 0.68rem; letter-spacing: 2px; text-transform: uppercase; color: var(--dim); font-weight: 600; padding: 0.8rem 0; border-bottom: 1px solid var(--ink); }
+        .qty-table th:last-child, .qty-table td.q { text-align: right; white-space: nowrap; padding-left: 1rem; }
+        .qty-table td { padding: 0.55rem 0; font-size: 0.9rem; color: #333; border-bottom: 1px solid var(--line); vertical-align: top; }
+        .qty-table td.q { font-family: 'Space Grotesk', sans-serif; color: var(--forest); font-weight: 500; }
+        .qty-table tr.grp td { font-family: 'Space Grotesk', sans-serif; font-size: 1rem; color: var(--ink); font-weight: 500; padding-top: 1.6rem; border-bottom: 1px solid var(--ink); }
+        .qty-table tr.grp td .n { color: var(--gold); margin-right: 0.6rem; }
+        .room-strip { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 1.5rem; }
+        .room-strip > div { padding: 1.1rem 0.8rem; border-right: 1px solid var(--line); }
+        .room-strip > div:last-child { border-right: none; }
+        .room-strip .gl-label { font-size: 0.62rem; letter-spacing: 2px; text-transform: uppercase; color: var(--dim); font-weight: 500; }
+        .room-strip .gl-val { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; color: var(--ink); }
+
         @media (max-width: 720px) {
+            .room-strip { grid-template-columns: repeat(2, 1fr); }
+            .room-strip > div { border-bottom: 1px solid var(--line); }
             .container { padding: 4rem 1.5rem; }
             h2.display { font-size: 1.9rem; }
             .scope-block { padding: 3rem 0; }
@@ -192,6 +207,7 @@
 <nav class="quicknav">
     <a href="#overview">Overview</a>
     <a href="#work">Work Included</a>
+    <a href="#quantities">Quantities</a>
     <a href="#upgrade">Optional Upgrades</a>
     <a href="#investment">Investment</a>
 </nav>
@@ -226,9 +242,9 @@
 <tr><td class="wt-num">4</td><td><div class="wt-name">Backer Board &amp; Waterproofing</div><div class="wt-desc">New cement board and waterproof membrane at the tub surround (about 72 sq ft).</div></td><td class="wt-price">Included</td></tr>
 <tr><td class="wt-num">5</td><td><div class="wt-name">Tile Surround</div><div class="wt-desc">Supply and install new tile over about 72 sq ft, including a diamond accent strip and a wall niche. Grout and seal.</div><div class="wt-flag">Tile material budget: up to $12 per sq ft</div></td><td class="wt-price">Included</td></tr>
 <tr><td class="wt-num">6</td><td><div class="wt-name">Drywall Repair</div><div class="wt-desc">Patch drywall where the surround meets existing walls, then tape, texture to match and prime.</div></td><td class="wt-price">Included</td></tr>
-<tr><td class="wt-num">7</td><td><div class="wt-name">Paint</div><div class="wt-desc">Paint the bathroom walls and ceiling (two coats), plus the baseboard, door casing and door.</div></td><td class="wt-price">Included</td></tr>
+<tr><td class="wt-num">7</td><td><div class="wt-name">Paint</div><div class="wt-desc">Paint the bathroom walls and ceiling (two coats), plus the baseboard, door casing and door (two coats each).</div></td><td class="wt-price">Included</td></tr>
 <tr><td class="wt-num">8</td><td><div class="wt-name">Baseboard &amp; Casing</div><div class="wt-desc">Replace baseboard and door casing as needed.</div></td><td class="wt-price">Included</td></tr>
-<tr><td class="wt-num">9</td><td><div class="wt-name">Reset Fixtures &amp; Accessories</div><div class="wt-desc">Detach and reset mirrors, light fixtures, towel bar, accessory shelf, fan cover, heating register, outlet covers and shower curtain rod.</div></td><td class="wt-price">Included</td></tr>
+<tr><td class="wt-num">9</td><td><div class="wt-name">Reset Fixtures &amp; Accessories</div><div class="wt-desc">Detach and reset mirrors, light fixtures, towel bar, accessory shelf, fan cover, heating register, outlet covers and shower curtain rod. Includes detaching and resetting the interior door and knob.</div></td><td class="wt-price">Included</td></tr>
         </table>
 
         <div class="scope-columns">
@@ -263,6 +279,83 @@
                 <li><strong>Payment schedule</strong> is set out in the contract.</li>
             </ul>
         </div>
+    </article>
+</section>
+
+<section class="container" style="padding-top: 0;" id="quantities">
+    <article class="scope-block" style="padding-top: 0;">
+        <header class="scope-header">
+            <div>
+                <span class="eyebrow" style="margin-bottom: 0.4rem;">For Review</span>
+                <h3>Quantities by work area.</h3>
+            </div>
+        </header>
+        <p class="scope-narrative" style="margin-bottom: 0;">Quantities used to prepare this proposal, listed for review. Tile quantities are based on about 72 sq ft at the tub surround and may shift slightly with on-site measurement.</p>
+
+        <div class="room-strip">
+            <div><div class="gl-label">Walls</div><div class="gl-val">243 SF</div></div>
+            <div><div class="gl-label">Ceiling</div><div class="gl-val">72 SF</div></div>
+            <div><div class="gl-label">Walls &amp; Ceiling</div><div class="gl-val">315 SF</div></div>
+            <div><div class="gl-label">Floor</div><div class="gl-val">57 SF</div></div>
+            <div><div class="gl-label">Ceiling Height</div><div class="gl-val">8&#8242;</div></div>
+        </div>
+
+        <table class="qty-table">
+<tr><th>Item</th><th>Qty</th></tr>
+<tr class="grp"><td colspan="2"><span class="n">1</span>Demo &amp; Protection</td></tr>
+<tr><td>Remove tile surround</td><td class="q">61 SF</td></tr>
+<tr><td>Remove 1/2" cement board</td><td class="q">61 SF</td></tr>
+<tr><td>Remove bathtub</td><td class="q">1 EA</td></tr>
+<tr><td>Floor protection, plastic and tape</td><td class="q">110 SF</td></tr>
+<tr><td>Floor protection, heavy paper and tape</td><td class="q">57 SF</td></tr>
+<tr><td>Mask surface area for demo and wall repairs</td><td class="q">120 SF</td></tr>
+<tr><td>Haul away debris</td><td class="q">1 truckload</td></tr>
+<tr><td>Final clean</td><td class="q">57 SF</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">2</span>New Bathtub</td></tr>
+<tr><td>Supply and install new standard bathtub</td><td class="q">1 EA</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">3</span>Plumbing</td></tr>
+<tr><td>Toilet, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Replace fixture supply line</td><td class="q">1 EA</td></tr>
+<tr><td>Tub/shower faucet, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Tub/shower faucet finish trim, detach and reset</td><td class="q">1 EA</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">4</span>Backer Board &amp; Waterproofing</td></tr>
+<tr><td>1/2" cement board</td><td class="q">72 SF</td></tr>
+<tr><td>Waterproof membrane</td><td class="q">72 SF</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">5</span>Tile Surround</td></tr>
+<tr><td>Tile, supply and install</td><td class="q">72 SF</td></tr>
+<tr><td>Diamond accent strip, tile labor</td><td class="q">3 HR</td></tr>
+<tr><td>Wall niche</td><td class="q">1 EA</td></tr>
+<tr><td>Seal grout</td><td class="q">72 SF</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">6</span>Drywall Repair</td></tr>
+<tr><td>1/2" drywall, hang, tape and ready for texture</td><td class="q">12 SF</td></tr>
+<tr><td>Tape joint, new to existing drywall</td><td class="q">3 LF</td></tr>
+<tr><td>Tape joint, drywall to tile edge</td><td class="q">23 LF</td></tr>
+<tr><td>Texture to match</td><td class="q">15 SF</td></tr>
+<tr><td>Seal with primer, 1 coat</td><td class="q">15 SF</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">7</span>Paint</td></tr>
+<tr><td>Walls and ceiling, 2 coats</td><td class="q">315 SF</td></tr>
+<tr><td>New baseboard, seal and paint, 2 coats</td><td class="q">3 LF</td></tr>
+<tr><td>Existing baseboard, paint, 2 coats</td><td class="q">13 LF</td></tr>
+<tr><td>Door and window trim and jamb, 2 coats</td><td class="q">2 EA</td></tr>
+<tr><td>Door, 2 coats</td><td class="q">1 EA</td></tr>
+<tr><td>Mask and prep for paint, tape only</td><td class="q">16 LF</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">8</span>Baseboard &amp; Casing</td></tr>
+<tr><td>Baseboard, 4 1/4"</td><td class="q">3 LF</td></tr>
+<tr><td>Door casing, 3 1/4"</td><td class="q">7 LF</td></tr>
+<tr class="grp"><td colspan="2"><span class="n">9</span>Reset Fixtures &amp; Accessories</td></tr>
+<tr><td>Mirrors, detach and reset</td><td class="q">2 EA (12 SF)</td></tr>
+<tr><td>Light fixtures, detach and reset</td><td class="q">2 EA</td></tr>
+<tr><td>Towel bar, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Glass shelf accessory, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Bathroom fan cover, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Heat/AC register, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Outlet and switch covers, remove and reinstall</td><td class="q">3 EA</td></tr>
+<tr><td>Shower curtain rod, detach and reset</td><td class="q">1 EA</td></tr>
+<tr><td>Interior door, detach and reset (slab)</td><td class="q">1 EA</td></tr>
+<tr><td>Door knob/lockset, detach and reset</td><td class="q">1 EA</td></tr>
+        </table>
+
+        <p class="timeline-caveat">Optional upgrades: new floor tile removes and replaces about 57 SF of floor tile; the swinging glass panel is 1 panel on the tub.</p>
     </article>
 </section>
 
